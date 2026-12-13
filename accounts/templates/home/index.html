@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p>this is my testing things ok fro the nabin testin</p>
+    <table>
+      <tr>
+        <th>name</th>
+        <th>class</th>
+        <th>rollno</th>
+      </tr>
+      {%for peoples in people%}
+      <tr>
+        <td>{{peoples.name}}</td>
+        <td>{{peoples.class}}</td>
+        <td>{{peoples.rollno}}</td>
+      </tr>
+      {%endfor%}
+    </table>
+  </body>
+</html>
