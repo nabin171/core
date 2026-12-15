@@ -1,4 +1,0 @@
-Django~=6.1.0
-djangorestframework
-django-environ
-psycopg[binary]
