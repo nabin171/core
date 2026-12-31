@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Title</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>this is second page of html</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p>Start building your content here.</p>
+      </section>
+    </main>
+    <ul>
+      {% for x in leads %}
+      <li>{{x}}</li>
+      {% endfor %}
+    </ul>
+
+    <footer>
+      <p>&copy; 2026 Your Name</p>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+  </body>
+</html>

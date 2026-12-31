@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+ {% block content %}
+
+    <a href="{% url 'leads:lead-list' %}">Go back to leads</a>
+
+    <h1>These are the details of: {{ lead.first_name }}</h1>
+
+    <p>The person's age: {{ lead.age }}</p>
+
+    <p>The agent responsible for this lead is: {{ lead.agent }}</p>
+
+    <a href="{% url 'leads:lead-update' lead.pk %}">Lead Update</a>
+
+    <a href="{% url 'leads:lead-delete' lead.pk %}">Lead Delete</a>
+ {% endblock content %}

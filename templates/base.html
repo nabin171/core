@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Title</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+      .lead {
+        padding: 20px;
+        backgrond-color: #f6f6f6l;
+      }
+    </style>
+  </head>
+  <body>
+  <div class="max-w-4xl bg-gray-100 mx-auto">{% include "navbar.html" %}</div>
+    {% block content %} {% endblock content %} {% include "script.html" %}
+  </body>
+</html>
